@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" role="img" aria-label="Portrait placeholder for Morenikeji Aminat Omobolanle">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a0d47"/>
+      <stop offset="55%" stop-color="#6d1747"/>
+      <stop offset="100%" stop-color="#a12333"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#fbb03b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#fbb03b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="600" fill="url(#bg)"/>
+  <rect width="480" height="600" fill="url(#glow)"/>
+  <circle cx="240" cy="215" r="76" fill="#faf6f0" fill-opacity="0.16" stroke="#fbb03b" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M105 510c12-92 66-142 135-142s123 50 135 142" fill="#faf6f0" fill-opacity="0.14" stroke="#fbb03b" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="240" y="232" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="44" font-weight="700" fill="#faf6f0" letter-spacing="3">MAO</text>
+  <text x="240" y="455" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="14" font-weight="600" fill="#faf6f0" fill-opacity="0.88" letter-spacing="2">MORENIKEJI AMINAT</text>
+  <text x="240" y="480" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="11" font-weight="500" fill="#fbb03b" letter-spacing="1.5">LMS ADMIN &amp; ELEARNING DEVELOPER</text>
+</svg>
